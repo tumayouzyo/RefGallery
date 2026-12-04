@@ -1,4 +1,5 @@
 ## Install
+There is no need for installation; simply need to specify that the agent should use this repository.
 ```
 git clone https://github.com/tumayouzyo/RefGallery.git
 ```
